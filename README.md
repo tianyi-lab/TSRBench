@@ -109,6 +109,9 @@ bash inference/vision_opensource/vision_inference.sh
 ```
 You could add more models in the *.sh files
 
+## License
+This project is released under the [Apache License 2.0](LICENSE).
+
 ## Citation
 ```
 @article{yu2026tsrbench,
